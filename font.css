@@ -1,0 +1,14 @@
+/* Установленная локальная Forma используется, если браузер видит её. */
+@font-face {
+  font-family: Forma Deck;
+  src: local("Forma DJR Cyrillic Deck Regular"),
+       local("Forma DJR Cyrillic Deck"),
+       local("FormaDJRCyrillicDeck-Regular");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+/* Для публикации добавьте лицензированный WOFF2 в assets/fonts и
+   замените src выше на url("assets/fonts/forma-deck-regular.woff2") format("woff2").
+   Не публикуйте файл, если лицензия этого не допускает. */
+:root { --font-forma: "Forma Deck", Arial, sans-serif; }
