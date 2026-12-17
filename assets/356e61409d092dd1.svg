@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="276.029" height="270.828" viewBox="0 0 276.029 270.828" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-54.448" y="-54.448" width="384.925" height="379.724"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(27.22px);clip-path:url(#bgblur_0_0_204_clip_path);height:100%;width:100%"></div></foreignObject><g id="Union" filter="url(#filter0_i_0_204)" data-figma-bg-blur-radius="54.448">
+<path d="M170.041 0C170.948 0 171.834 0.283416 172.572 0.810547L181.773 7.37793H258.746C268.605 7.37794 276.466 15.6119 276.01 25.46L265.401 254.346C264.974 263.569 257.372 270.828 248.139 270.828H17.2822C7.73775 270.828 5.98385e-05 263.09 0 253.546V24.6592C0.000193287 15.1148 7.73783 7.37793 17.2822 7.37793H82.8564L92.0635 0.810547C92.8018 0.283816 93.6868 0 94.5938 0H170.041Z" fill="url(#paint0_linear_0_204)"/>
+</g>
+<defs>
+<filter id="filter0_i_0_204" x="-54.448" y="-54.448" width="384.925" height="379.724" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.08896"/>
+<feGaussianBlur stdDeviation="2.17792"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_204"/>
+</filter>
+<clipPath id="bgblur_0_0_204_clip_path" transform="translate(54.448 54.448)"><path d="M170.041 0C170.948 0 171.834 0.283416 172.572 0.810547L181.773 7.37793H258.746C268.605 7.37794 276.466 15.6119 276.01 25.46L265.401 254.346C264.974 263.569 257.372 270.828 248.139 270.828H17.2822C7.73775 270.828 5.98385e-05 263.09 0 253.546V24.6592C0.000193287 15.1148 7.73783 7.37793 17.2822 7.37793H82.8564L92.0635 0.810547C92.8018 0.283816 93.6868 0 94.5938 0H170.041Z"/>
+</clipPath><linearGradient id="paint0_linear_0_204" x1="176.975" y1="-60.2619" x2="176.975" y2="318.332" gradientUnits="userSpaceOnUse">
+<stop offset="0.403727" stop-color="#A88ACA"/>
+<stop offset="0.730152" stop-color="#D2B4EC"/>
+</linearGradient>
+</defs>
+</svg>
